@@ -103,38 +103,45 @@
             <!-- Left Column: Contact Form -->
             <div class="col-lg-6">
                 <h2 class="mb-4">Send Us a Message</h2>
-                <form>
+                <form action="https://formspree.io/f/mdkpqaba" method="POST">
                     <div class="row mb-3">
                         <div class="col">
-                            <input type="text" class="form-control" placeholder="First Name" required>
+                            <input type="text" name="first_name" class="form-control" placeholder="First Name" required>
                         </div>
                         <div class="col">
-                            <input type="text" class="form-control" placeholder="Second Name" required>
+                            <input type="text" name="second_name" class="form-control" placeholder="Second Name" required>
                         </div>
                     </div>
+
                     <div class="mb-3">
-                        <input type="email" class="form-control" placeholder="Email" required>
+                        <input type="email" name="email" class="form-control" placeholder="Email" required>
                     </div>
+
                     <div class="mb-3">
-                        <input type="text" class="form-control" placeholder="Subject" required>
+                        <input type="text" name="subject" class="form-control" placeholder="Subject" required>
                     </div>
+
                     <div class="mb-3">
-                        <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+                        <textarea name="message" class="form-control" rows="5" placeholder="Your Message" required></textarea>
                     </div>
+
                     <button type="submit" class="btn btn-primary">Send Message</button>
                 </form>
+
             </div>
 
             <!-- Right Column: Contact Info -->
             <div class="col-lg-6">
                 <h2 class="mb-4">Get in Touch</h2>
                 <p><i class="bi bi-telephone-fill"></i> +45 31882244</p>
-                <p><i class="bi bi-envelope-fill"></i> globalyouthbridgesdk@gmail.com</p>
+                <p><i class="bi bi-envelope-fill"></i> globalyouthbridgesdk@gmail.com, kalimantzalimary@gmail.com</p>
+                
                 <p><i class="bi bi-geo-alt-fill"></i>
-                    <a href="https://www.google.com/maps/place/Trong%C3%A5rdsvej+46,+2800+Kongens+Lyngby/@55.7780574,12.529752,17z/data=!3m1!4b1!4m6!3m5!1s0x46524e786c323325:0x313fa598982dc499!8m2!3d55.7780544!4d12.5323269!16s%2Fg%2F11ltcjwkwn?entry=ttu&g_ep=EgoyMDI1MDgxMS4wIKXMDSoASAFQAw%3D%3D"
-                        target="_blank" class="text-decoration-none">
-                    Trongårdsvej 46, 2800 Kongens Lyngby, Denmark
-                    </a></p>
+                        <a href="https://www.google.com/maps/place/Ålekistevej+172,+2720+Vanløse,+Denmark"
+                            target="_blank" class="text-decoration-none">
+                            Ålekistevej 172, 2720 Vanløse, Denmark
+                        </a>
+                </p>
             </div>
         </div>
     </main>
