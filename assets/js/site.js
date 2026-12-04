@@ -1,5 +1,67 @@
 (function () {
   var da = document.documentElement.lang === "da";
+
+  // Edit a project's header photos here. Its linked cards use the same list and crop.
+  var projectHeaders = {
+    "project-cultural-fusion-nights": [],
+    "project-greener-homes": [
+      {
+        "src": "images/greener-homes/gh-potatoes.jpg",
+        "en": "Volunteers laughing as they plant potatoes in a garden bed",
+        "da": "Frivillige griner, mens de planter kartofler i et bed",
+        "position": "50% 22%"
+      }
+    ],
+    "project-repair-and-recycle": [
+      {
+        "src": "images/repair-and-recycle/header/bicycle-repair.webp",
+        "position": "50% 49%"
+      },
+      {
+        "src": "images/repair-and-recycle/header/mirror-restoration.webp",
+        "position": "50% 45%"
+      },
+      {
+        "src": "images/repair-and-recycle/header/measuring-a-panel.webp",
+        "position": "50% 46%"
+      }
+    ],
+    "project-unplugging-to-connect": [
+      {
+        "src": "images/unplugging-to-connect/elafonissos-3.jpg",
+        "en": "Group walking on a hillside above the turquoise bay of Elafonissos",
+        "da": "En gruppe går på en bakke over den turkise bugt ved Elafonissos"
+      }
+    ]
+  };
+  var assetsUrl = new URL('../', document.currentScript.src);
+
+  function showProjectHeader(media, slug, isHeader) {
+    var photos = projectHeaders[slug];
+    if (!media || !photos || !photos.length) return;
+    media.classList.toggle('repair-project-hero', photos.length === 3);
+    var images = photos.map(function (photo, index) {
+      var image = document.createElement('img');
+      image.alt = isHeader ? (photo[da ? 'da' : 'en'] || '') : '';
+      image.decoding = 'async';
+      if (isHeader && index === Math.floor(photos.length / 2)) image.fetchPriority = 'high';
+      if (!isHeader) image.loading = 'lazy';
+      if (photo.position) image.style.objectPosition = photo.position;
+      image.src = new URL(photo.src, assetsUrl).href;
+      return image;
+    });
+    media.replaceChildren.apply(media, images);
+  }
+
+  var pageSlug = location.pathname.split('/').pop().replace(/\.html$/, '');
+  if (pageSlug.endsWith('-results')) pageSlug = pageSlug.slice(0, -8);
+  showProjectHeader(document.querySelector('.pagehero__media'), pageSlug, true);
+  document.querySelectorAll('a[href*="project-"]').forEach(function (link) {
+    var media = link.querySelector('.frame, .panel__media');
+    var slug = new URL(link.href).pathname.split('/').pop().replace(/\.html$/, '');
+    showProjectHeader(media, slug, false);
+  });
+
   var T = da ? {
     menu: "Menu", close: "Luk", fill: "Udfyld venligst dette felt.", mail: "Skriv venligst en gyldig e-mailadresse.",
     sending: "Sender…", ok: "Tak. Din besked er sendt.", bad: "Beskeden kunne ikke sendes. Skriv til os på kalimantzalimary@gmail.com."

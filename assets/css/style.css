@@ -224,7 +224,8 @@ figcaption{margin-top:.6rem;font-size:.86rem;color:var(--ink-soft)}
 @media(min-width:800px){.col3{grid-template-columns:repeat(3,1fr)}}
 .col3 h3{font-size:var(--fs-h3);margin-bottom:.7rem;line-height:1.08}
 .card{display:block;text-decoration:none}
-.card .frame{aspect-ratio:5/4}
+.card .frame{display:block;aspect-ratio:5/4}
+.card .frame.repair-project-hero{display:grid}
 .card .frame img{transition:transform 1.1s var(--ease)}
 .card:hover .frame img{transform:scale(1.05)}
 .card h3{font-size:clamp(1.7rem,3.2vw,2.8rem);margin-block:.8rem .6rem;transition:color .25s}
@@ -477,14 +478,15 @@ body::after{content:"";position:fixed;inset:0;z-index:400;pointer-events:none;op
 }
 .repair-gallery ul {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
-  gap: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: clamp(1rem, 3vw, 2.5rem);
   padding: 0;
   list-style: none;
 }
 .repair-gallery a {
   display: block;
-  height: 100%;
+
   overflow: hidden;
   border: 1px solid #aebfb4;
   border-radius: .65rem;
@@ -494,13 +496,17 @@ body::after{content:"";position:fixed;inset:0;z-index:400;pointer-events:none;op
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 4 / 3;
   object-fit: contain;
   background: #f7f9f7;
 }
 .repair-gallery span {
   display: block;
-  padding: .65rem .8rem;
+  padding: .8rem 1rem;
+  font-weight: 600;
+}
+
+@media (max-width: 760px) {
+  .repair-gallery ul { grid-template-columns: minmax(0, 1fr); }
 }
 
 .repair-game-preview {
@@ -524,3 +530,7 @@ body::after{content:"";position:fixed;inset:0;z-index:400;pointer-events:none;op
   .repair-project-hero { grid-template-columns: minmax(0, 1fr); }
   .repair-project-hero img:not(:nth-child(2)) { display: none; }
 }
+
+.resultslink__portraits { grid-column: 1; display: flex; gap: .45rem; margin-block: .4rem; }
+.resultslink__portraits img { width: 3rem; height: 3rem; object-fit: cover; object-position: center 32%; border-radius: 50%; }
+.resultslink__portraits ~ .resultslink__arr { grid-row: 1 / 4; }

@@ -307,11 +307,11 @@ const language = {
   }
 };
 
-const photoDirectory = new URL('../img/repair-game/', document.currentScript.src);
+const photoDirectory = new URL('../images/repair-and-recycle/game/', document.currentScript.src);
 const danish = document.documentElement.lang === 'da';
 const copy = language[danish ? 'da' : 'en'];
 const toolNames = danish ? danishNames : englishNames;
-const guideDirectory = new URL('../images/repair-and-fix/', document.currentScript.src);
+const guideDirectory = new URL('../images/repair-and-recycle/gallery/', document.currentScript.src);
 const languageIndex = danish ? 1 : 0;
 const $ = id => document.getElementById(id);
 const bitSource = ['Bosch DIY', 'https://www.bosch-diy.com/gb/en/all-about-diy/encyclopedia/guide-to-drills'];
