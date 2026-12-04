@@ -1,0 +1,63 @@
+body{margin:0;background:#eef2ef;color:#19332e;font:1rem/1.5 system-ui,sans-serif}
+.quiz{max-width:52rem;margin:auto;padding:clamp(1rem,4vw,2rem)}
+nav,.controls{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.25rem}
+a{color:#215e46;text-underline-offset:.2em}
+h1{font-size:clamp(2rem,6vw,3rem);line-height:1.1;margin-bottom:.5rem}
+h2{font-size:1.35rem}
+button,select{font:inherit;color:inherit;background:white;border:1px solid #849d90;border-radius:.65rem;padding:.65rem;max-width:100%}
+button:not(:disabled),select{cursor:pointer}
+:focus-visible{outline:3px solid #a36b24;outline-offset:3px}
+#options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+.option{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;min-width:0;gap:.45rem;overflow-wrap:anywhere}
+.option-photos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(.15rem, 1vw, .65rem);
+  width: 100%;
+}
+.option img {
+  flex: 1;
+  display: block;
+  min-width: 0;
+  width: 100%;
+  height: clamp(7rem, 26vw, 13rem);
+  object-fit: contain;
+  background: #f7f8f6;
+  border-radius: .35rem;
+}
+#options.options--sequence { grid-template-columns: minmax(0, 1fr); }
+.options--sequence .option img {
+  width: 0;
+  height: clamp(3.75rem, 14vw, 7rem);
+}
+@media(min-width: 640px) {
+  #options:has(> .option:nth-child(3):last-child):not(.options--sequence) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.photo-credits{padding-inline-start:1.75rem}
+.photo-credits li{margin-block:.35rem}
+.correct{background:#d6ebd8;border-color:#287344}
+.wrong{background:#f7dddd;border-color:#a43d3d}
+#feedback:empty{display:none}
+#feedback{margin-block:1.25rem;padding:1rem 1.15rem;border:1px solid #aebfb4;border-radius:.65rem;background:#fff}
+.feedback-result{margin:0;font-weight:700}
+.feedback-choices {
+  list-style: none;
+  padding: 0;
+  margin: .85rem 0;
+}
+.feedback-choices li {
+  padding: .65rem 0;
+  border-top: 1px solid #d5e0d9;
+}
+.feedback-choices p {
+  margin: .2rem 0 0;
+  max-width: 70ch;
+}
+.feedback-source{display:inline-block;font-size:.95rem;overflow-wrap:anywhere}
+#next{background:#19332e;color:white}
+progress{width:100%;accent-color:#287344}
+footer{margin-top:2rem;border-top:1px solid #bccbc3;font-size:.95rem}
+@media(max-width:360px){#options{grid-template-columns:1fr}}

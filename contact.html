@@ -1,184 +1,118 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <link rel="icon" type="image/png" href="pics/common/browser-logo.png">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us</title>
-    <!-- Bootstrap 5 CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Bootstrap Icons -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
-    <!-- Datta Able Theme CSS -->
-    <link rel="stylesheet" href="https://codedthemes.com/datta-able/bootstrap-lite/assets/css/style.css">
-    <style>
-        .custom-header {
-            background-color: #0c4a6e;
-        }
-        
-        .custom-header .nav-link {
-            color: #fff;
-        }
-        
-        .custom-header .nav-link:hover {
-            color: #cfd4da;
-        }
-        
-        .social-icons a {
-            color: #fff;
-            font-size: 1.2rem;
-            margin-left: 10px;
-        }
-        
-        .social-icons a:hover {
-            color: #cfd4da;
-        }
-        /* Contact section */
-        
-        .contact-section {
-            padding: 60px 0;
-        }
-        
-        .contact-info i {
-            font-size: 1.2rem;
-            color: #0c4a6e;
-            margin-right: 10px;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact | Global Youth Bridges</title>
+<meta name="description" content="Get in touch with Global Youth Bridges.">
+<meta name="theme-color" content="#06202F">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Global Youth Bridges">
+<meta property="og:title" content="Contact | Global Youth Bridges">
+<meta property="og:description" content="Get in touch with Global Youth Bridges.">
+<meta property="og:image" content="https://globalyouthbridges.com/assets/img/elafonissos-3.jpg">
+<meta property="og:url" content="https://globalyouthbridges.com/contact.html">
+<meta property="og:locale" content="en_GB">
+<link rel="canonical" href="https://globalyouthbridges.com/contact.html">
+<link rel="alternate" hreflang="en" href="https://globalyouthbridges.com/contact.html">
+<link rel="alternate" hreflang="da" href="https://globalyouthbridges.com/da/contact.html">
+<link rel="alternate" hreflang="x-default" href="https://globalyouthbridges.com/contact.html">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.className+=' js';</script>
 </head>
-
 <body>
-    <!-- Navbar -->
-    <header class="pc-header custom-header">
-        <div class="container-fluid">
-            <nav class="navbar navbar-expand-lg navbar-dark">
-                <a class="navbar-brand fw-bold text-white" href="index.html">
-                    <img src="pics/common/browser-logo.png" alt="Global Youth Bridges" height="40" class="d-inline-block align-text-top"> Global Youth Bridges</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarNav">
-                    <ul class="navbar-nav ms-auto align-items-center">
-                        <li class="nav-item">
-                            <a class="nav-link" href="about.html">About Us</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="expertise.html">Areas of Expertise</a>
-                        </li>
-                        <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="#" id="projectsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                                Projects
-                            </a>
-                            <ul class="dropdown-menu" aria-labelledby="projectsDropdown">
-                                <li><a class="dropdown-item" href="local-missions.html">Local Missions</a></li>
-                                <li><a class="dropdown-item" href="cultural-exchange.html">Cultural Exchange</a></li>
-                            </ul>
-                        </li>
-                        <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="#" id="projectsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                                Learn from projects
-                            </a>
-                            <ul class="dropdown-menu" aria-labelledby="projectsDropdown">
-                                <li><a class="dropdown-item" href="Greener-homes.html">Greener homes</a></li>
-                                <li><a class="dropdown-item" href="Digitilisation.html">Ethical Digitalization</a></li>
-                            </ul>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link active" href="contact.html">Contact Us</a>
-                        </li>
-                        <li class="nav-item social-icons">
-                            <a href="https://facebook.com/yourpage" target="_blank"><i class="bi bi-facebook"></i></a>
-                            <a href="https://instagram.com/yourpage" target="_blank"><i class="bi bi-instagram"></i></a>
-                        </li>
-                    </ul>
-                </div>
-            </nav>
-        </div>
-    </header>
-
-    <!-- Contact Section -->
-    <main class="container contact-section">
-        <div class="row g-5">
-            <!-- Left Column: Contact Form -->
-            <div class="col-lg-6">
-                <h2 class="mb-4">Send Us a Message</h2>
-                <form action="https://formspree.io/f/mdkpqaba" method="POST">
-                    <div class="row mb-3">
-                        <div class="col">
-                            <input type="text" name="first_name" class="form-control" placeholder="First Name" required>
-                        </div>
-                        <div class="col">
-                            <input type="text" name="second_name" class="form-control" placeholder="Second Name" required>
-                        </div>
-                    </div>
-
-                    <div class="mb-3">
-                        <input type="email" name="email" class="form-control" placeholder="Email" required>
-                    </div>
-
-                    <div class="mb-3">
-                        <input type="text" name="subject" class="form-control" placeholder="Subject" required>
-                    </div>
-
-                    <div class="mb-3">
-                        <textarea name="message" class="form-control" rows="5" placeholder="Your Message" required></textarea>
-                    </div>
-
-                    <button type="submit" class="btn btn-primary">Send Message</button>
-                </form>
-
-            </div>
-
-            <!-- Right Column: Contact Info -->
-            <div class="col-lg-6">
-                <h2 class="mb-4">Get in Touch</h2>
-                <p><i class="bi bi-telephone-fill"></i> +45 31882244</p>
-                <p><i class="bi bi-envelope-fill"></i> globalyouthbridgesdk@gmail.com, kalimantzalimary@gmail.com</p>
-                
-                <p><i class="bi bi-geo-alt-fill"></i>
-                        <a href="https://www.google.com/maps/place/Ålekistevej+172,+2720+Vanløse,+Denmark"
-                            target="_blank" class="text-decoration-none">
-                            Ålekistevej 172, 2720 Vanløse, Denmark
-                        </a>
-                </p>
-            </div>
-        </div>
-    </main>
-
-    <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<a class="skip" href="#main">Skip to content</a>
+<div class="veil" aria-hidden="true"></div>
+<header class="head">
+  <div class="head__in">
+    <a class="brand" href="index.html"><img class="brand__logo" src="assets/img/favicon.png" alt="" width="50" height="50"><span>Global Youth<br>Bridges</span><b class="sr">Global Youth Bridges home</b></a>
+    <div class="head__act">
+      <a class="langlink" href="da/contact.html" hreflang="da" lang="da"><span aria-hidden="true">DA</span><span class="sr">Dansk version</span></a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="menu"><span class="burger__t">Menu</span><span class="burger__bars" aria-hidden="true"></span></button>
+    </div>
+  </div>
+</header>
+<nav class="menu" id="menu" aria-label="Main">
+  <ul class="menu__list">
+    <li><a href="index.html" style="--i:0"><span class="n">01 /</span>Home</a></li>
+    <li><a href="about.html" style="--i:1"><span class="n">02 /</span>About Us</a></li>
+    <li><a href="projects.html" style="--i:2"><span class="n">03 /</span>Our Projects</a></li>
+    <li><a href="opportunities.html" style="--i:3"><span class="n">04 /</span>Opportunities</a></li>
+    <li><a href="news.html" style="--i:4"><span class="n">05 /</span>News &amp; Events</a></li>
+    <li><a href="contact.html" style="--i:5" aria-current="page"><span class="n">06 /</span>Contact</a></li>
+  </ul>
+  <div class="menu__foot"><div class="menu__langs"><a href="contact.html" aria-current="true">English</a><a href="da/contact.html" lang="da" hreflang="da">Dansk</a></div><a href="mailto:kalimantzalimary@gmail.com">kalimantzalimary@gmail.com</a><a href="https://www.instagram.com/globalyouthbridges/" target="_blank" rel="noopener">Instagram</a></div>
+</nav>
+<main id="main" tabindex="-1">
+<section class="pagehero pagehero--short">
+  <div class="pagehero__media"><img src="assets/img/index2.jpg" alt="Sunset over the sea at Elafonissos" width="1800" height="1350" fetchpriority="high"></div>
+  <div class="pagehero__in wrap"><span class="label">Contact</span><h1>Let's <em class="a">talk</em></h1></div>
+</section>
+<section class="section">
+  <div class="wrap contact">
+    <form id="contact-form" action="https://formspree.io/f/mdkpqaba" method="POST">
+      <div class="two">
+        <div class="field"><label for="first_name">First name</label><input id="first_name" name="first_name" autocomplete="given-name" required aria-describedby="first_name-err"><span class="err" id="first_name-err"></span></div>
+        <div class="field"><label for="second_name">Last name</label><input id="second_name" name="second_name" autocomplete="family-name" required aria-describedby="second_name-err"><span class="err" id="second_name-err"></span></div>
+      </div>
+      <div class="field"><label for="email">Email</label><input id="email" type="email" name="email" autocomplete="email" required aria-describedby="email-err"><span class="err" id="email-err"></span></div>
+      <div class="field"><label for="subject">Subject</label><input id="subject" name="subject" required aria-describedby="subject-err"><span class="err" id="subject-err"></span></div>
+      <div class="field"><label for="message">Message</label><textarea id="message" name="message" required aria-describedby="message-err"></textarea><span class="err" id="message-err"></span></div>
+      <div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+      <p class="consent">We use your details only to reply to you. See our <a href="privacy.html">Privacy Policy</a>.</p>
+      <button class="btn submit" type="submit">Send message <span class="arr" aria-hidden="true">→</span></button>
+      <p class="formmsg" id="form-msg" role="status"></p>
+    </form>
+    <dl class="info rv">
+      <dt class="label">Email</dt><dd><a class="tlink" href="mailto:kalimantzalimary@gmail.com">kalimantzalimary@gmail.com</a></dd>
+      <dt class="label">Instagram</dt><dd><a class="tlink" href="https://www.instagram.com/globalyouthbridges/" target="_blank" rel="noopener">@globalyouthbridges</a></dd>
+      <dt class="label">Address</dt><dd>Ålekistevej 172<br>2720 Vanløse, Denmark</dd>
+      <dt class="label">Registration</dt><dd>CVR 45027171</dd>
+    </dl>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__top">
+      <div>
+        <img class="foot__logo" src="assets/img/favicon.png" alt="Global Youth Bridges logo" width="96" height="96" loading="lazy">
+        <p>A voluntary, non-profit youth organisation based in Denmark.</p>
+      </div>
+      <div>
+        <span class="label">Explore</span>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="projects.html">Our Projects</a></li>
+          <li><a href="opportunities.html">Opportunities</a></li>
+          <li><a href="news.html">News &amp; Events</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <span class="label">Get in touch</span>
+        <ul>
+          <li><a href="mailto:kalimantzalimary@gmail.com">kalimantzalimary@gmail.com</a></li>
+          <li><a href="https://www.instagram.com/globalyouthbridges/" target="_blank" rel="noopener">Instagram</a></li>
+          <li>Ålekistevej 172, 2720 Vanløse, Denmark</li>
+          <li>CVR 45027171</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot__eu">
+      <div class="logos">
+        <img src="assets/img/eu-cofunded.jpg" alt="Co-funded by the European Union" width="1100" height="231" loading="lazy">
+        <img class="logo-ufs" src="assets/img/ufs-logo.png" alt="Uddannelses- og Forskningsstyrelsen" width="158" height="58" loading="lazy">
+      </div>
+      <p>Our local solidarity projects are co-funded by the European Union through the European Solidarity Corps. Funding details are shown on each project page.</p>
+    </div>
+    <div class="foot__base">
+      <span>© 2026 Global Youth Bridges</span>
+      <span><a href="privacy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="cookies.html">Cookie Policy</a></span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/site.js"></script>
 </body>
-
-<script>
-    document.addEventListener("DOMContentLoaded", function() {
-        const dropdowns = document.querySelectorAll(".nav-item.dropdown");
-
-        dropdowns.forEach(dropdown => {
-            const menu = dropdown.querySelector(".dropdown-menu");
-
-            // Hover to open, but close others first
-            dropdown.addEventListener("mouseenter", () => {
-                closeAll();
-                menu.classList.add("show");
-            });
-        });
-
-        // Close when clicking anywhere outside
-        document.addEventListener("click", (e) => {
-            const isDropdown = e.target.closest(".nav-item.dropdown");
-            if (!isDropdown) {
-                closeAll();
-            }
-        });
-
-        // Helper: close all dropdowns
-        function closeAll() {
-            document.querySelectorAll(".dropdown-menu").forEach(menu => {
-                menu.classList.remove("show");
-            });
-        }
-    });
-</script>
-
 </html>

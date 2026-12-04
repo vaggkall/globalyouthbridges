@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reparationsspillet | Global Youth Bridges</title>
+  <link rel="alternate" hreflang="en" href="../game-repair-and-fix.html">
+  <link rel="stylesheet" href="../assets/css/repair-game.css">
+  <script src="../assets/js/repair-game.js" defer></script>
+</head>
+<body>
+  <main class="quiz">
+    <nav>
+      <a href="project-repair-and-recycle.html">Tilbage til Repair and Recycle</a>
+      <a hreflang="en" lang="en" href="../game-repair-and-fix.html">English</a>
+    </nav>
+    <header>
+      <h1>Reparationsspillet</h1>
+      <p>Vælg billedet eller billedrækkefølgen, der passer til opgaven.</p>
+      <div class="controls">
+        <label for="level">Sværhedsgrad</label>
+        <select id="level">
+          <option value="all">Alle 36 opgaver</option>
+          <option value="beginner">Begynder</option>
+          <option value="intermediate">Øvet</option>
+          <option value="advanced">Værkstedsopgaver</option>
+        </select>
+        <button id="restart" type="button">Start forfra</button>
+      </div>
+    </header>
+    <noscript><p>Aktivér JavaScript for at spille.</p></noscript>
+    <p id="status"></p>
+    <progress id="bar" aria-label="Quizforløb" value="0" max="36"></progress>
+    <h2 id="question" tabindex="-1"></h2>
+    <div id="options"></div>
+    <div id="feedback"></div>
+    <button id="next" type="button" hidden>Næste opgave</button>
+    <footer>
+      <p>Alle fotos er gemt sammen med spillet og kan vises uden internetforbindelse.</p>
+      <details>
+        <summary>Fotokilder og licenser</summary>
+        <p>Fotografierne er skaleret og komprimeret til spillet.</p>
+        <ol class="photo-credits">
+          <li>Silvanol V&#230;g 5 · <a href="https://www.silvan.dk/produkt/silvanol-vaegmaling-5-hvid-225-l-2860-9726529">Silvan</a></li>
+          <li>Silvanol V&#230;g 10 · <a href="https://www.silvan.dk/produkt/silvanol-vaegmaling-10-hvid-225-l-2860-9726536">Silvan</a></li>
+          <li>Silvanol V&#230;g 25 · <a href="https://www.silvan.dk/produkt/silvanol-vaegmaling-25-hvid-225-l-2860-9726543">Silvan</a></li>
+          <li>Dyrup K&#248;kken &amp; Bad 25 · <a href="https://www.silvan.dk/produkt/dyrup-vaegmaling-koekken--bad-25-hvid-225-l-2860-1835388">Silvan</a></li>
+          <li>Dyrup Fugtbremsende 25 · <a href="https://www.silvan.dk/produkt/dyrup-vaegmaling-fugtbremsende-25-hvid-45-l-2863-1848490">Silvan</a></li>
+          <li>Dyrup Ekstra Sp&#230;rrende 02 · <a href="https://www.silvan.dk/produkt/dyrup-loft--vaegmaling-ekstra-spaerrende-02-hvid-45-l-2860-2017097">Silvan</a></li>
+          <li>Kram panhovedskrue · <a href="https://www.silvan.dk/produkt/kram-spaanskruer-elforzinket-staal-oe40x16-mm-18-stk-2701-9697328">Silvan</a></li>
+          <li>UniversalDetect v&#230;gscanner · <a href="https://www.bosch-diy.com/gb/en/p/universaldetect-0603681301">Bosch DIY</a></li>
+          <li>Spiralbor i HSS til metal (beskåret) · R. Henrik Nilsson · <a href="https://commons.wikimedia.org/wiki/File:Ca_1970_HSS_twist_drill_bit_diameter_6_5_mm_by_AB_Malcus_Holmquist_Halmstad_Sweden.jpg">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+          <li>Målebånd · 多多123 · <a href="https://commons.wikimedia.org/wiki/File:B%26Q_Tape_Measure.jpg">Fotokilde</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+          <li>Kombinationsvinkel · Kyle Van Horn · <a href="https://commons.wikimedia.org/wiki/File:Combination_square.jpg">Fotokilde</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
+          <li>Vaterpas · Evan-Amos · <a href="https://commons.wikimedia.org/wiki/File:Tool-level.jpg">Fotokilde</a> · Offentligt domæne</li>
+          <li>Laserlinjevaterpas · Jeremykemp · <a href="https://commons.wikimedia.org/wiki/File:Laser_line_level.jpg">Fotokilde</a> · Offentligt domæne</li>
+          <li>Syl · SilentC · <a href="https://commons.wikimedia.org/wiki/File:Scratchawl.jpg">Fotokilde</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+          <li>Skruetvinge · R. Henrik Nilsson · <a href="https://commons.wikimedia.org/wiki/File:1960s_F_clamp_by_Broederna_Wibells_Smidesfabrik_Eskilstuna_Sweden.jpg">Fotokilde</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+          <li>C-tvinge · DineshAdv · <a href="https://commons.wikimedia.org/wiki/File:G-clamps.JPG">Fotokilde</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+          <li>Hurtigtvinge · J.C. Fields · <a href="https://commons.wikimedia.org/wiki/File:Irwin_Quick-Grip_bar_clamp.jpg">Fotokilde</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+          <li>Bore-/skruemaskine · Greg Hume · <a href="https://commons.wikimedia.org/wiki/File:CordlessDrill.jpg">Fotokilde</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+          <li>Slagskruemaskine · Daraku K. · <a href="https://commons.wikimedia.org/wiki/File:HiKOKI_cordless_impact_driver_WH36DC.jpg">Fotokilde</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+          <li>Træbor med centerspids · Emrys2 · <a href="https://commons.wikimedia.org/wiki/File:Drill_tip_spur.jpg">Fotokilde</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+          <li>Forstnerbor · Kuebi · <a href="https://commons.wikimedia.org/wiki/File:Forstner_Bohrer_01.jpg">Fotokilde</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+          <li>Forsænkerbor · Graibeard · <a href="https://commons.wikimedia.org/wiki/File:4FlutedCountersink.jpg">Fotokilde</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
+          <li>Murbor · Emrys2, Duftmaske02 · <a href="https://commons.wikimedia.org/wiki/File:Drill_tip_masonry_vert.jpg">Fotokilde</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+          <li>Stiksav · Widar23 · <a href="https://commons.wikimedia.org/wiki/File:Makita_DJV181.jpg">Fotokilde</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+          <li>Rundsav · National Institute for Occupational Safety and Health · <a href="https://commons.wikimedia.org/wiki/File:Circular_Saw_-_unbranded.jpg">Fotokilde</a> · Offentligt domæne</li>
+          <li>Dyksav med føringsskinne · Blind cyclist · <a href="https://commons.wikimedia.org/wiki/File:Track_saw.jpeg">Fotokilde</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+          <li>Kap- og geringssav · Ewen Roberts, Luigi Chiesa · <a href="https://commons.wikimedia.org/wiki/File:Mitre_saw_white.jpg">Fotokilde</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
+          <li>Håndsav · Securiger · <a href="https://commons.wikimedia.org/wiki/File:Crosscut_saw.JPG">Fotokilde</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+          <li>Japansk træksav · Simon A. Eugster · <a href="https://commons.wikimedia.org/wiki/File:Japanese_Saw_Ryoba.jpeg">Fotokilde</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+          <li>Oscillerende multiværktøj · Ralf Pfeifer · <a href="https://commons.wikimedia.org/wiki/File:Oscillator-Fein-Multimaster-350Q.jpg">Fotokilde</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+          <li>Excentersliber · Dave Pape · <a href="https://commons.wikimedia.org/wiki/File:Random_orbit_sander.jpg">Fotokilde</a> · Offentligt domæne</li>
+          <li>Båndsliber · Luigi Zanasi · <a href="https://commons.wikimedia.org/wiki/File:Belt_sander_bosch.jpg">Fotokilde</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/ca/">CC BY-SA 2.0 ca</a></li>
+          <li>Slibepapir i ark · Simon Eugster · <a href="https://commons.wikimedia.org/wiki/File:Schleifpapier_verschiedene_Sorten.jpg">Fotokilde</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+          <li>Slibepapir med korn 220 · Woodsurfsc · <a href="https://commons.wikimedia.org/wiki/File:220_grit_(scale).jpg">Fotokilde</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+          <li>Træskrue · Dmitry Makeev · <a href="https://commons.wikimedia.org/wiki/File:Wood_screws.jpg">Fotokilde</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></li>
+          <li>Confirmatskrue · Bronzaclose · <a href="https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BD%D1%84%D0%B8%D1%80%D0%BC%D0%B0%D1%82.JPG">Fotokilde</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></li>
+          <li>Stemmejern · Fishdecoy · <a href="https://commons.wikimedia.org/wiki/File:Wood_chisel.JPG">Fotokilde</a> · Offentligt domæne</li>
+          <li>Skabssamleskrue · Andy Dingley · <a href="https://commons.wikimedia.org/wiki/File:Sleeve_nuts.jpg">Fotokilde</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+          <li>Rawlplug · Rawlplug / Joanna Korzeniewska-Wieczorek · <a href="https://commons.wikimedia.org/wiki/File:Wall_plugs_plastic_(cropped).jpg">Fotokilde</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+          <li>Hulrumsanker · Nikolskoy Yury · <a href="https://commons.wikimedia.org/wiki/File:Bolt_molly.jpg">Fotokilde</a> · Offentligt domæne</li>
+          <li>Skjult hængsel · Pavel Krok · <a href="https://commons.wikimedia.org/wiki/File:Topfscharnier.jpg">Fotokilde</a> · <a href="https://creativecommons.org/licenses/by-sa/2.5/">CC BY-SA 2.5</a></li>
+          <li>Unbrakonøgle · Leon Brooks · <a href="https://commons.wikimedia.org/wiki/File:Set_of_eight_hex_allen_keys_on_ring_on_table.jpg">Fotokilde</a> · Offentligt domæne</li>
+          <li>Trælim · Cjp24 · <a href="https://commons.wikimedia.org/wiki/File:Wood_glue.jpg">Fotokilde</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+          <li>Tapemarkering på borebit · Garycookejr · <a href="https://commons.wikimedia.org/wiki/File:Drill_Bit_Tape_Marker.jpg">Fotokilde</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+          <li>Bordrundsavsklinge · Santeri Viinamäki · <a href="https://commons.wikimedia.org/wiki/File:Table_saw_blade.jpg">Fotokilde</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+        </ol>
+      </details>
+      <p>Følg producentens anvisninger om tilbehør, befæstelse og sikker brug.</p>
+    </footer>
+  </main>
+</body>
+</html>

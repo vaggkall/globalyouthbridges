@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Game Repair and Fix | Global Youth Bridges</title>
+  <link rel="alternate" hreflang="da" href="da/game-repair-and-fix.html">
+  <link rel="stylesheet" href="assets/css/repair-game.css">
+  <script src="assets/js/repair-game.js" defer></script>
+</head>
+<body>
+  <main class="quiz">
+    <nav>
+      <a href="project-repair-and-recycle.html">Back to Repair and Recycle</a>
+      <a hreflang="da" lang="da" href="da/game-repair-and-fix.html">Dansk</a>
+    </nav>
+    <header>
+      <h1>Game Repair and Fix</h1>
+      <p>Choose the photo or photo sequence that fits the repair.</p>
+      <div class="controls">
+        <label for="level">Difficulty</label>
+        <select id="level">
+          <option value="all">All 36 challenges</option>
+          <option value="beginner">Beginner</option>
+          <option value="intermediate">Intermediate</option>
+          <option value="advanced">Workshop challenges</option>
+        </select>
+        <button id="restart" type="button">Restart</button>
+      </div>
+    </header>
+    <noscript><p>Enable JavaScript to play.</p></noscript>
+    <p id="status"></p>
+    <progress id="bar" aria-label="Quiz progress" value="0" max="36"></progress>
+    <h2 id="question" tabindex="-1"></h2>
+    <div id="options"></div>
+    <div id="feedback"></div>
+    <button id="next" type="button" hidden>Next challenge</button>
+    <footer>
+      <p>All photos are included with the game and can display offline.</p>
+      <details>
+        <summary>Photo credits and licenses</summary>
+        <p>Photographs were resized and compressed for the game.</p>
+        <ol class="photo-credits">
+          <li>Silvanol V&#230;g 5 · <a href="https://www.silvan.dk/produkt/silvanol-vaegmaling-5-hvid-225-l-2860-9726529">Silvan</a></li>
+          <li>Silvanol V&#230;g 10 · <a href="https://www.silvan.dk/produkt/silvanol-vaegmaling-10-hvid-225-l-2860-9726536">Silvan</a></li>
+          <li>Silvanol V&#230;g 25 · <a href="https://www.silvan.dk/produkt/silvanol-vaegmaling-25-hvid-225-l-2860-9726543">Silvan</a></li>
+          <li>Dyrup K&#248;kken &amp; Bad 25 · <a href="https://www.silvan.dk/produkt/dyrup-vaegmaling-koekken--bad-25-hvid-225-l-2860-1835388">Silvan</a></li>
+          <li>Dyrup Fugtbremsende 25 · <a href="https://www.silvan.dk/produkt/dyrup-vaegmaling-fugtbremsende-25-hvid-45-l-2863-1848490">Silvan</a></li>
+          <li>Dyrup Ekstra Sp&#230;rrende 02 · <a href="https://www.silvan.dk/produkt/dyrup-loft--vaegmaling-ekstra-spaerrende-02-hvid-45-l-2860-2017097">Silvan</a></li>
+          <li>Kram pan-head screw · <a href="https://www.silvan.dk/produkt/kram-spaanskruer-elforzinket-staal-oe40x16-mm-18-stk-2701-9697328">Silvan</a></li>
+          <li>UniversalDetect wall scanner · <a href="https://www.bosch-diy.com/gb/en/p/universaldetect-0603681301">Bosch DIY</a></li>
+          <li>HSS twist drill bit for metal (cropped) · R. Henrik Nilsson · <a href="https://commons.wikimedia.org/wiki/File:Ca_1970_HSS_twist_drill_bit_diameter_6_5_mm_by_AB_Malcus_Holmquist_Halmstad_Sweden.jpg">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+          <li>Tape measure · 多多123 · <a href="https://commons.wikimedia.org/wiki/File:B%26Q_Tape_Measure.jpg">Photo source</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+          <li>Combination square · Kyle Van Horn · <a href="https://commons.wikimedia.org/wiki/File:Combination_square.jpg">Photo source</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
+          <li>Spirit level · Evan-Amos · <a href="https://commons.wikimedia.org/wiki/File:Tool-level.jpg">Photo source</a> · Public domain</li>
+          <li>Laser level · Jeremykemp · <a href="https://commons.wikimedia.org/wiki/File:Laser_line_level.jpg">Photo source</a> · Public domain</li>
+          <li>Awl · SilentC · <a href="https://commons.wikimedia.org/wiki/File:Scratchawl.jpg">Photo source</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+          <li>F-clamp · R. Henrik Nilsson · <a href="https://commons.wikimedia.org/wiki/File:1960s_F_clamp_by_Broederna_Wibells_Smidesfabrik_Eskilstuna_Sweden.jpg">Photo source</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+          <li>C-clamp · DineshAdv · <a href="https://commons.wikimedia.org/wiki/File:G-clamps.JPG">Photo source</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+          <li>Quick-grip clamp · J.C. Fields · <a href="https://commons.wikimedia.org/wiki/File:Irwin_Quick-Grip_bar_clamp.jpg">Photo source</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+          <li>Drill/driver · Greg Hume · <a href="https://commons.wikimedia.org/wiki/File:CordlessDrill.jpg">Photo source</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+          <li>Impact driver · Daraku K. · <a href="https://commons.wikimedia.org/wiki/File:HiKOKI_cordless_impact_driver_WH36DC.jpg">Photo source</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+          <li>Brad-point bit · Emrys2 · <a href="https://commons.wikimedia.org/wiki/File:Drill_tip_spur.jpg">Photo source</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+          <li>Forstner bit · Kuebi · <a href="https://commons.wikimedia.org/wiki/File:Forstner_Bohrer_01.jpg">Photo source</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+          <li>Countersink bit · Graibeard · <a href="https://commons.wikimedia.org/wiki/File:4FlutedCountersink.jpg">Photo source</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
+          <li>Masonry bit · Emrys2, Duftmaske02 · <a href="https://commons.wikimedia.org/wiki/File:Drill_tip_masonry_vert.jpg">Photo source</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+          <li>Jigsaw · Widar23 · <a href="https://commons.wikimedia.org/wiki/File:Makita_DJV181.jpg">Photo source</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+          <li>Circular saw · National Institute for Occupational Safety and Health · <a href="https://commons.wikimedia.org/wiki/File:Circular_Saw_-_unbranded.jpg">Photo source</a> · Public domain</li>
+          <li>Track saw · Blind cyclist · <a href="https://commons.wikimedia.org/wiki/File:Track_saw.jpeg">Photo source</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+          <li>Mitre saw · Ewen Roberts, Luigi Chiesa · <a href="https://commons.wikimedia.org/wiki/File:Mitre_saw_white.jpg">Photo source</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
+          <li>Hand saw · Securiger · <a href="https://commons.wikimedia.org/wiki/File:Crosscut_saw.JPG">Photo source</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+          <li>Japanese pull saw · Simon A. Eugster · <a href="https://commons.wikimedia.org/wiki/File:Japanese_Saw_Ryoba.jpeg">Photo source</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+          <li>Oscillating multi-tool · Ralf Pfeifer · <a href="https://commons.wikimedia.org/wiki/File:Oscillator-Fein-Multimaster-350Q.jpg">Photo source</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+          <li>Random orbital sander · Dave Pape · <a href="https://commons.wikimedia.org/wiki/File:Random_orbit_sander.jpg">Photo source</a> · Public domain</li>
+          <li>Belt sander · Luigi Zanasi · <a href="https://commons.wikimedia.org/wiki/File:Belt_sander_bosch.jpg">Photo source</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/ca/">CC BY-SA 2.0 ca</a></li>
+          <li>Sandpaper sheets · Simon Eugster · <a href="https://commons.wikimedia.org/wiki/File:Schleifpapier_verschiedene_Sorten.jpg">Photo source</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+          <li>220-grit sandpaper · Woodsurfsc · <a href="https://commons.wikimedia.org/wiki/File:220_grit_(scale).jpg">Photo source</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+          <li>Wood screw · Dmitry Makeev · <a href="https://commons.wikimedia.org/wiki/File:Wood_screws.jpg">Photo source</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></li>
+          <li>Confirmat screw · Bronzaclose · <a href="https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BD%D1%84%D0%B8%D1%80%D0%BC%D0%B0%D1%82.JPG">Photo source</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></li>
+          <li>Wood chisel · Fishdecoy · <a href="https://commons.wikimedia.org/wiki/File:Wood_chisel.JPG">Photo source</a> · Public domain</li>
+          <li>Cabinet connector bolt · Andy Dingley · <a href="https://commons.wikimedia.org/wiki/File:Sleeve_nuts.jpg">Photo source</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+          <li>Wall plug · Rawlplug / Joanna Korzeniewska-Wieczorek · <a href="https://commons.wikimedia.org/wiki/File:Wall_plugs_plastic_(cropped).jpg">Photo source</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+          <li>Hollow-wall anchor · Nikolskoy Yury · <a href="https://commons.wikimedia.org/wiki/File:Bolt_molly.jpg">Photo source</a> · Public domain</li>
+          <li>Concealed hinge · Pavel Krok · <a href="https://commons.wikimedia.org/wiki/File:Topfscharnier.jpg">Photo source</a> · <a href="https://creativecommons.org/licenses/by-sa/2.5/">CC BY-SA 2.5</a></li>
+          <li>Hex key · Leon Brooks · <a href="https://commons.wikimedia.org/wiki/File:Set_of_eight_hex_allen_keys_on_ring_on_table.jpg">Photo source</a> · Public domain</li>
+          <li>Wood glue · Cjp24 · <a href="https://commons.wikimedia.org/wiki/File:Wood_glue.jpg">Photo source</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+          <li>Drill-bit tape marker · Garycookejr · <a href="https://commons.wikimedia.org/wiki/File:Drill_Bit_Tape_Marker.jpg">Photo source</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+          <li>Table saw blade · Santeri Viinamäki · <a href="https://commons.wikimedia.org/wiki/File:Table_saw_blade.jpg">Photo source</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+        </ol>
+      </details>
+      <p>Follow the manufacturer’s instructions for accessories, fasteners and safe operation.</p>
+    </footer>
+  </main>
+</body>
+</html>

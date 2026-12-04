@@ -1,326 +1,190 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <link rel="icon" type="image/png" href="pics/common/browser-logo.png">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Minimal Menu - Datta Able Theme</title>
-    <!-- Bootstrap 5 CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Bootstrap Icons -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
-    <!-- Datta Able Theme CSS (Lite Version) -->
-    <link rel="stylesheet" href="https://codedthemes.com/datta-able/bootstrap-lite/assets/css/style.css">
-    <style>
-        /* Custom header color */
-        
-        .custom-header {
-            background-color: #0c4a6e;
-        }
-        
-        .custom-header .nav-link {
-            color: #fff;
-        }
-        
-        .custom-header .nav-link:hover {
-            color: #cfd4da;
-        }
-        
-        .social-icons a {
-            color: #fff;
-            font-size: 1.2rem;
-            margin-left: 10px;
-        }
-        
-        .social-icons a:hover {
-            color: #cfd4da;
-        }
-        
-        .carousel-item img {
-            max-height: 600px;
-            /* pick the height you want */
-            width: auto;
-            /* auto adjust width */
-            margin: 0 auto;
-            /* center the image horizontally */
-        }
-        
-        .expertise-section {
-            padding: 60px 0;
-            border-bottom: 1px solid #ddd;
-        }
-        
-        .expertise-section img {
-            max-width: 100%;
-            height: auto;
-            border-radius: 8px;
-        }
-        
-        .custom-img {
-            width: 100px;
-            /* fixed width */
-            height: auto;
-            /* keeps aspect ratio */
-        }
-    </style>
-</head>
-
-<body>
-    <!-- Custom-Colored Navbar -->
-    <header class="pc-header custom-header">
-        <div class="container-fluid">
-            <nav class="navbar navbar-expand-lg navbar-dark">
-                <a class="navbar-brand fw-bold text-white" href="#">
-                    <img src="pics/common/browser-logo.png" alt="Global Youth Bridges" height="40" class="d-inline-block align-text-top"> Global Youth Bridges</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarNav">
-                    <ul class="navbar-nav ms-auto align-items-center">
-                        <li class="nav-item">
-                            <a class="nav-link" href="about.html">About Us</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="expertise.html">Areas of Expertise</a>
-                        </li>
-                        <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="#" id="projectsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                                Projects
-                            </a>
-                            <ul class="dropdown-menu" aria-labelledby="projectsDropdown">
-                                <li><a class="dropdown-item" href="local-missions.html">Local Missions</a></li>
-                                <li><a class="dropdown-item" href="cultural-exchange.html">International Cultural Exchange</a></li>
-                            </ul>
-                        </li>
-                        <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="#" id="projectsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                                Learn from projects
-                            </a>
-                            <ul class="dropdown-menu" aria-labelledby="projectsDropdown">
-                                <li><a class="dropdown-item" href="Greener-homes.html">Greener homes</a></li>
-                                <li><a class="dropdown-item" href="Digitilisation.html">Ethical Digitalization</a></li>
-                            </ul>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="contact.html">Contact Us</a>
-                        </li>
-                        <!-- Social Media Icons -->
-                        <li class="nav-item social-icons">
-                            <a href="https://www.facebook.com/share/1YEHS4xsHK/?mibextid=wwXIfr" target="_blank" aria-label="Facebook">
-                                <i class="bi bi-facebook"></i>
-                            </a>
-                            <a href="https://www.instagram.com/globalyouthbridges/profilecard " target="_blank" aria-label="Instagram">
-                                <i class="bi bi-instagram"></i>
-                            </a>
-                        </li>
-                    </ul>
-                </div>
-            </nav>
-        </div>
-    </header>
-
-<!--     !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!11!!!!!!!!!!!!!!!!!!         Carousel      !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!11111                                  -->
-<div id="mainCarousel" class="carousel slide mt-4" data-bs-ride="carousel">
-
-  <div class="carousel-inner">
-
-    <!-- Slide 1 — DEFAULT ACTIVE -->
-    <div class="carousel-item active">
-      <a href="https://globalyouthbridges.com/cultural-exchange.html">
-        <img
-          src="pics/index/elafonissos.jpg"
-          alt="Slide 1"
-          class="d-block mx-auto"
-          style="max-height:725px; width:auto; object-fit:contain;"
-        >
-        <div class="carousel-caption d-none d-md-block">
-          <h5>International Cultural Exchanges</h5>
-          <p>Elafonisos, Greece: Unplugging to Connect</p>
-        </div>
-      </a>
-    </div>
-
-    <!-- Slide 2 -->
-    <div class="carousel-item">
-      <a href="https://globalyouthbridges.com/Greener-homes.html">
-        <img
-          src="pics/index/Greener Homes all.jpg"
-          alt="Slide 2"
-          class="d-block mx-auto"
-          style="max-height:725px; width:auto; object-fit:contain;"
-        >
-        <div class="carousel-caption d-none d-md-block">
-          <h5>Local Missions</h5>
-          <p>Greener homes, Healthier lives: Sustainability starts at Home</p>
-        </div>
-      </a>
-    </div>
-
-    <!-- Slide 3 -->
-    <div class="carousel-item">
-      <a href="https://globalyouthbridges.com/cultural-exchange.html">
-        <img
-          src="pics/index/index2.jpg"
-          alt="Slide 3"
-          class="d-block mx-auto"
-          style="max-height:725px; width:auto; object-fit:contain;"
-        >
-        <div class="carousel-caption d-none d-md-block">
-          <h5>International Cultural Exchanges</h5>
-          <p>Elafonisos, Greece: Unplugging to Connect</p>
-        </div>
-      </a>
-    </div>
-
-    <!-- Slide 4 -->
-    <div class="carousel-item">
-      <a href="https://globalyouthbridges.com/Greener-homes.html">
-        <img
-          src="pics/index/Greener Homes potatoes.jpg"
-          alt="Slide 4"
-          class="d-block mx-auto"
-          style="max-height:725px; width:auto; object-fit:contain;"
-        >
-        <div class="carousel-caption d-none d-md-block">
-          <h5>Local Missions</h5>
-          <p>Greener homes, Healthier lives: Sustainability starts at Home</p>
-        </div>
-      </a>
-    </div>
-
-  </div>
-
-  <!-- Controls -->
-  <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
-    <span class="carousel-control-prev-icon"></span>
-    <span class="visually-hidden">Previous</span>
-  </button>
-
-  <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
-    <span class="carousel-control-next-icon"></span>
-    <span class="visually-hidden">Next</span>
-  </button>
-
-  <!-- Indicators -->
-  <div class="carousel-indicators">
-    <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="0" class="active"></button>
-    <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="1"></button>
-    <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="2"></button>
-    <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="3"></button>
-  </div>
-
-</div>
-
-<!-- !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!          end carousel          !!!!!!!!!!!!!!!!!1!!!!!!!!!!!!!!!!!!!!!!                       -->
-
-
-    <main class="container my-5">
-        <div class="row g-4">
-
-            <!-- Expertise 1 -->
-            <div class="col-md-4">
-                <div class="d-flex align-items-start">
-                    <img src="pics/Expertise/volunteering.png" class="me-3 custom-img" alt="Volunteering">
-                    <div>
-                        <h3>Volunteering</h3>
-                        <p>A culture built on volunteerism and solidarity fosters a society where respect for human values leads to collective well-being and lasting prosperity.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Expertise 2 -->
-            <div class="col-md-4">
-                <div class="d-flex align-items-start">
-                    <img src="pics/Expertise/youth.jpg" class="me-3 custom-img" alt="Youth">
-                    <div>
-                        <h3>Youth</h3>
-                        <p>We focus on empowering young people—those with dreams, ideals, and hope...</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Expertise 3 -->
-            <div class="col-md-4">
-                <div class="d-flex align-items-start">
-                    <img src="pics/Expertise/environment.jpeg" class="me-3 custom-img" alt="Environment">
-                    <div>
-                        <h3>Environmental Sustainability</h3>
-                        <p>The organization is committed to environmental sustainability, focusing on meeting current needs while safeguarding resources for future generations.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Expertise 4 -->
-            <div class="col-md-4">
-                <div class="d-flex align-items-start">
-                    <img src="pics/Expertise/Dancing.png" class="me-3 custom-img" alt="Sports and Dance">
-                    <div>
-                        <h3>Sports and Dance</h3>
-                        <p>The organization promotes sports and dance as engaging tools for teamwork, discipline, and self-expression...</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Expertise 5 -->
-            <div class="col-md-4">
-                <div class="d-flex align-items-start">
-                    <img src="pics/Expertise/well_being.png" class="me-3 custom-img" alt="Well-being">
-                    <div>
-                        <h3>Well-being</h3>
-                        <p>Overall well-being by reducing stress, boosting self-esteem, and strengthening social connections...</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Expertise 6 -->
-            <div class="col-md-4">
-                <div class="d-flex align-items-start">
-                    <img src="pics/Expertise/Equality.png" class="me-3 custom-img" alt="Equality">
-                    <div>
-                        <h3>Equality</h3>
-                        <p>We are committed to promoting equality by ensuring that every individual, regardless of their background, has access to the same opportunities and rights.</p>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </main>
-
-    <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-</body>
-
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Global Youth Bridges | Youth organisation in Denmark</title>
+<meta name="description" content="Global Youth Bridges is a voluntary, non-profit youth organisation in Denmark working on volunteering, sustainability, inclusion, well-being and active citizenship.">
+<meta name="theme-color" content="#06202F">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Global Youth Bridges">
+<meta property="og:title" content="Global Youth Bridges | Youth organisation in Denmark">
+<meta property="og:description" content="Global Youth Bridges is a voluntary, non-profit youth organisation in Denmark working on volunteering, sustainability, inclusion, well-being and active citizenship.">
+<meta property="og:image" content="https://globalyouthbridges.com/assets/img/elafonissos-3.jpg">
+<meta property="og:url" content="https://globalyouthbridges.com/index.html">
+<meta property="og:locale" content="en_GB">
+<link rel="canonical" href="https://globalyouthbridges.com/index.html">
+<link rel="alternate" hreflang="en" href="https://globalyouthbridges.com/index.html">
+<link rel="alternate" hreflang="da" href="https://globalyouthbridges.com/da/index.html">
+<link rel="alternate" hreflang="x-default" href="https://globalyouthbridges.com/index.html">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="stylesheet" href="assets/css/style.css">
 <script>
-    document.addEventListener("DOMContentLoaded", function() {
-        const dropdowns = document.querySelectorAll(".nav-item.dropdown");
-
-        dropdowns.forEach(dropdown => {
-            const menu = dropdown.querySelector(".dropdown-menu");
-
-            // Hover to open, but close others first
-            dropdown.addEventListener("mouseenter", () => {
-                closeAll();
-                menu.classList.add("show");
-            });
-        });
-
-        // Close when clicking anywhere outside
-        document.addEventListener("click", (e) => {
-            const isDropdown = e.target.closest(".nav-item.dropdown");
-            if (!isDropdown) {
-                closeAll();
-            }
-        });
-
-        // Helper: close all dropdowns
-        function closeAll() {
-            document.querySelectorAll(".dropdown-menu").forEach(menu => {
-                menu.classList.remove("show");
-            });
-        }
-    });
+(function(){var h=document.documentElement;h.className+=' js';
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+try{if(!sessionStorage.getItem('gybIntro')){sessionStorage.setItem('gybIntro','1');h.className+=' has-intro';}}catch(e){}}})();
 </script>
-
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="veil" aria-hidden="true"></div>
+<div class="intro" aria-hidden="true"><div class="intro__in"><img class="intro__logo" src="assets/img/favicon.png" alt="" width="112" height="112"><div class="intro__t"><span>Global Youth Bridges</span></div></div></div>
+<header class="head">
+  <div class="head__in">
+    <a class="brand" href="index.html"><img class="brand__logo" src="assets/img/favicon.png" alt="" width="50" height="50"><span>Global Youth<br>Bridges</span><b class="sr">Global Youth Bridges home</b></a>
+    <div class="head__act">
+      <a class="langlink" href="da/index.html" hreflang="da" lang="da"><span aria-hidden="true">DA</span><span class="sr">Dansk version</span></a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="menu"><span class="burger__t">Menu</span><span class="burger__bars" aria-hidden="true"></span></button>
+    </div>
+  </div>
+</header>
+<nav class="menu" id="menu" aria-label="Main">
+  <ul class="menu__list">
+    <li><a href="index.html" style="--i:0" aria-current="page"><span class="n">01 /</span>Home</a></li>
+    <li><a href="about.html" style="--i:1"><span class="n">02 /</span>About Us</a></li>
+    <li><a href="projects.html" style="--i:2"><span class="n">03 /</span>Our Projects</a></li>
+    <li><a href="opportunities.html" style="--i:3"><span class="n">04 /</span>Opportunities</a></li>
+    <li><a href="news.html" style="--i:4"><span class="n">05 /</span>News &amp; Events</a></li>
+    <li><a href="contact.html" style="--i:5"><span class="n">06 /</span>Contact</a></li>
+  </ul>
+  <div class="menu__foot"><div class="menu__langs"><a href="index.html" aria-current="true">English</a><a href="da/index.html" lang="da" hreflang="da">Dansk</a></div><a href="mailto:kalimantzalimary@gmail.com">kalimantzalimary@gmail.com</a><a href="https://www.instagram.com/globalyouthbridges/" target="_blank" rel="noopener">Instagram</a></div>
+</nav>
+<main id="main" tabindex="-1">
+<section class="hero">
+  <!-- To use a video: add assets/video/hero.mp4 and replace the img below with
+       <video src="assets/video/hero.mp4" poster="assets/img/elafonissos-3.jpg" autoplay muted loop playsinline></video> -->
+  <div class="hero__media"><img src="assets/img/elafonissos-3.jpg" alt="Young people walking along a hillside above the turquoise bay of Elafonissos, Greece" width="1800" height="1012" fetchpriority="high"></div>
+  <div class="hero__in wrap">
+    <span class="label">Global Youth Bridges / Denmark</span>
+    <h1 class="hero__title" aria-label="Bridging youth. Building futures.">
+      <span class="line" aria-hidden="true"><span style="--d:0">Bridging</span></span>
+      <span class="line" aria-hidden="true"><span style="--d:1">youth.</span></span>
+      <span class="line" aria-hidden="true"><span style="--d:2"><em class="a">Building</em> futures.</span></span>
+    </h1>
+    <div class="hero__row">
+      <p class="lead">A voluntary, non-profit organisation connecting young people with learning, community action and experiences across borders.</p>
+      <div class="btns">
+        <a class="btn btn--solid" href="projects.html">Explore Our Projects <span class="arr" aria-hidden="true">→</span></a>
+        <a class="btn" href="opportunities.html">Discover Opportunities <span class="arr" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap sticky">
+    <div class="sticky__title">
+      <span class="label rv">Who we are</span>
+      <h2 class="rv">Every young person has <em class="a">potential.</em> Many just need the door held open.</h2>
+    </div>
+    <div class="sticky__body">
+      <p class="lead rv">Global Youth Bridges brings together young people and volunteers of different backgrounds and skill levels to strengthen civil society, in Denmark and internationally.</p>
+      <figure class="frame frame--wide rv"><img src="assets/img/utc-workout.jpg" alt="Young people gathered on towels for a group exercise session on a beach" width="1280" height="853" loading="lazy"></figure>
+      <p class="rv">We work on the issues young people live with today: the environment, mental well-being, human rights and social inequality. Much of that work happens outdoors and hands-on, through gardening, repair workshops and community activities. A central aim is to create real pathways for those with fewer opportunities.</p>
+      <p class="rv"><a class="tlink" href="about.html">More about Global Youth Bridges</a></p>
+    </div>
+  </div>
+</section>
+<section aria-labelledby="featured">
+  <div class="wrap sechead">
+    <div><span class="label rv">Featured projects</span><h2 class="h2 rv" id="featured">Recent and ongoing work</h2></div>
+    <a class="tlink rv" href="projects.html">All projects</a>
+  </div>
+  <a class="panel" href="project-repair-and-recycle.html">
+    <div class="panel__media" data-parallax><span class="ph ph--coral" aria-hidden="true"><span class="ph__note">Photos coming soon</span></span></div>
+    <div class="panel__in wrap">
+      <span class="label">Ongoing / European Solidarity Corps</span>
+      <h3>Repair and Recycle</h3>
+      <p>Practical skills to repair, restore and reuse everyday items instead of replacing them.</p>
+      <span class="more">View project <span aria-hidden="true">→</span></span>
+    </div>
+  </a>
+  <a class="panel" href="project-cultural-fusion-nights.html">
+    <div class="panel__media" data-parallax><span class="ph ph--lagoon" aria-hidden="true"><span class="ph__note">Photos coming soon</span></span></div>
+    <div class="panel__in wrap">
+      <span class="label">Completed 2026 / European Solidarity Corps</span>
+      <h3>Cultural Fusion Nights</h3>
+      <p>Shared dinners, celebrations and practical workshops for young newcomers and Danish residents.</p>
+      <span class="more">View project <span aria-hidden="true">→</span></span>
+    </div>
+  </a>
+  <a class="panel" href="project-greener-homes.html">
+    <div class="panel__media" data-parallax><img src="assets/img/gh-potatoes.jpg" alt="Volunteers laughing as they plant potatoes in a garden bed" width="1350" height="1800" loading="lazy" style="object-position:50% 24%"></div>
+    <div class="panel__in wrap">
+      <span class="label">Completed 2026 / European Solidarity Corps</span>
+      <h3>Greener Homes, Healthier Lives</h3>
+      <p>Urban gardening for young people with little or no outdoor space.</p>
+      <span class="more">View project <span aria-hidden="true">→</span></span>
+    </div>
+  </a>
+</section>
+<section class="section">
+  <div class="wrap cols">
+    <div class="notice rv">
+      <span class="label">Opportunities</span>
+      <h2>No open calls right now</h2>
+      <p>New exchanges and volunteering calls are listed here as soon as applications open.</p>
+      <div class="btns"><a class="btn" href="opportunities.html">Opportunities <span class="arr" aria-hidden="true">→</span></a></div>
+    </div>
+    <div class="notice rv" style="--d:1">
+      <span class="label">News &amp; Events</span>
+      <h2>Follow what happens next</h2>
+      <p>Workshops, project updates and events are shared on our news page and on Instagram.</p>
+      <div class="btns"><a class="btn" href="news.html">News &amp; Events <span class="arr" aria-hidden="true">→</span></a></div>
+    </div>
+  </div>
+</section>
+<section class="cta">
+  <div class="cta__media" data-parallax><img src="assets/img/index2.jpg" alt="Sunset over the sea and a sandy beach at Elafonissos" width="1800" height="1350" loading="lazy"></div>
+  <div class="cta__in wrap">
+    <span class="label rv">Get involved</span>
+    <h2 class="rv">Cross the bridge with us.</h2>
+    <div class="btns rv">
+      <a class="btn btn--solid" href="contact.html">Contact us <span class="arr" aria-hidden="true">→</span></a>
+      <a class="btn" href="projects.html">Our projects <span class="arr" aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__top">
+      <div>
+        <img class="foot__logo" src="assets/img/favicon.png" alt="Global Youth Bridges logo" width="96" height="96" loading="lazy">
+        <p>A voluntary, non-profit youth organisation based in Denmark.</p>
+      </div>
+      <div>
+        <span class="label">Explore</span>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="projects.html">Our Projects</a></li>
+          <li><a href="opportunities.html">Opportunities</a></li>
+          <li><a href="news.html">News &amp; Events</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <span class="label">Get in touch</span>
+        <ul>
+          <li><a href="mailto:kalimantzalimary@gmail.com">kalimantzalimary@gmail.com</a></li>
+          <li><a href="https://www.instagram.com/globalyouthbridges/" target="_blank" rel="noopener">Instagram</a></li>
+          <li>Ålekistevej 172, 2720 Vanløse, Denmark</li>
+          <li>CVR 45027171</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot__eu">
+      <div class="logos">
+        <img src="assets/img/eu-cofunded.jpg" alt="Co-funded by the European Union" width="1100" height="231" loading="lazy">
+        <img class="logo-ufs" src="assets/img/ufs-logo.png" alt="Uddannelses- og Forskningsstyrelsen" width="158" height="58" loading="lazy">
+      </div>
+      <p>Our local solidarity projects are co-funded by the European Union through the European Solidarity Corps. Funding details are shown on each project page.</p>
+    </div>
+    <div class="foot__base">
+      <span>© 2026 Global Youth Bridges</span>
+      <span><a href="privacy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="cookies.html">Cookie Policy</a></span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/site.js"></script>
+</body>
 </html>
