@@ -34,7 +34,7 @@
       }
     ]
   };
-  var assetsUrl = new URL('../', document.currentScript.src);
+  var siteRootUrl = new URL('../../', document.currentScript.src);
 
   function showProjectHeader(media, slug, isHeader) {
     var photos = projectHeaders[slug];
@@ -47,7 +47,7 @@
       if (isHeader && index === Math.floor(photos.length / 2)) image.fetchPriority = 'high';
       if (!isHeader) image.loading = 'lazy';
       if (photo.position) image.style.objectPosition = photo.position;
-      image.src = new URL(photo.src, assetsUrl).href;
+      image.src = new URL(photo.src, siteRootUrl).href;
       return image;
     });
     media.replaceChildren.apply(media, images);
